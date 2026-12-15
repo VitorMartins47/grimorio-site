@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Grimório — baixar o app</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Grimório: app Android para ler cartas de Magic em português, anotar dicas e montar decks de Commander.">
+<meta name="theme-color" content="#1d1126">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Grimório — Magic em português">
+<meta property="og:description" content="Leia as cartas de Magic em português, anote dicas e monte decks de Commander no celular.">
+<meta property="og:image" content="/og-image.png">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1d1126;--bg2:#2a1a36;--ink:#f4e9d2;--soft:#c9b9a6;--gold:#e2b25a;--line:#45304f;--card:#f3e6c8}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.08;margin:0}
+a{color:var(--gold)}
+.band{padding-block:clamp(36px,6vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;background:var(--gold);color:#24160a;font-weight:700;font-size:17px;text-decoration:none;border:0}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn.off{background:var(--line);color:var(--soft);pointer-events:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav b{font-family:Cinzel,serif;font-size:22px;letter-spacing:.5px}
+nav a{font-weight:600;text-decoration:none}
+</style>
+<nav><b><img src="/favicon.png" alt="" width="32" height="32" style="vertical-align:-7px;margin-right:8px;border-radius:8px">Grimório</b><a href="#instalar">Como instalar</a></nav>
+
+<style>
+.hero{background:radial-gradient(120% 90% at 85% 20%,#3b2350 0%,var(--bg) 60%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,56px);font-weight:800}
+.hero p.lead{font-size:18px;color:var(--soft);max-width:34em;margin:18px 0 28px}
+.meta{color:var(--soft);font-size:14px;margin-top:12px}
+.qr{display:none;margin-top:24px;gap:14px;align-items:center;color:var(--soft);font-size:14px}
+.qr div{background:#fff;padding:8px;border-radius:8px;line-height:0}
+@media(min-width:900px){.qr.on{display:flex}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+/* celular */
+.phone{justify-self:center;width:min(300px,78vw);aspect-ratio:9/18.5;background:#0d0912;border-radius:42px;padding:12px;box-shadow:0 30px 60px -20px #000,inset 0 0 0 2px #3a2a45}
+.scr{height:100%;border-radius:32px;background:#14121a;overflow:hidden;display:flex;flex-direction:column;font-size:12px}
+.bar{padding:22px 14px 10px;background:#1f1c27;color:var(--ink);font-weight:700;font-size:13px}
+.mc{margin:12px auto 8px;width:62%;aspect-ratio:488/680;border-radius:8px;background:linear-gradient(160deg,#4f9a63,#23552f);padding:6px;box-shadow:0 8px 18px -6px #000}
+.mc i{display:block;height:100%;border-radius:4px;background:linear-gradient(#cfe3c4 0 12%,#2f6b3d 12% 58%,#e9e2cc 58%);position:relative}
+.mc i::after{content:"";position:absolute;left:18%;right:18%;top:22%;height:26%;border-radius:50% 50% 10% 10%;background:radial-gradient(circle at 50% 30%,#a7d98b,#3f7d3c 70%)}
+.seg{display:flex;margin:4px 12px;background:#1f1c27;border-radius:8px;padding:2px}
+.seg span{flex:1;text-align:center;padding:5px 0;border-radius:6px;color:var(--ink)}
+.seg span:first-child{background:var(--gold);color:#1a1610;font-weight:700}
+.tx{margin:8px 12px;padding:10px;border-radius:8px;background:#1f1c27;color:var(--ink);line-height:1.45}
+.tx b{display:block;font-size:13px}.tx em{color:var(--gold);font-style:normal;font-size:11px}
+.ok{display:inline-block;margin:2px 12px;border:1px solid #5fb37a;color:#5fb37a;border-radius:5px;padding:1px 6px;font-size:10px;font-weight:700}
+.tabs{margin-top:auto;display:flex;justify-content:space-around;padding:10px 0 14px;background:#1f1c27;color:var(--soft);font-size:10px}
+.tabs span:first-child{color:var(--gold)}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Magic em português, carta por carta</h1>
+      <p class="lead">Busque qualquer carta e leia o texto em português logo abaixo da imagem. Guarde suas dicas em cada carta e monte seus decks de Commander, tudo no celular.</p>
+      <a class="btn off" id="dl" href="#instalar">Download em breve</a>
+      <p class="meta">Android 7 ou mais novo · grátis · funciona com internet para buscar cartas</p>
+      <div class="qr" id="qr"><div id="qrimg"></div><span>No computador?<br>Aponte a câmera do celular<br>para baixar direto nele.</span></div>
+    </div>
+    <div class="phone" aria-label="Tela do app mostrando uma carta com o texto em português">
+      <div class="scr">
+        <div class="bar">Druida do Bosque Antigo</div>
+        <div class="mc"><i></i></div>
+        <div class="seg"><span>Português</span><span>Original</span><span>Anotações</span></div>
+        <span class="ok">Texto oficial em português</span>
+        <div class="tx"><b>Druida do Bosque Antigo</b><em>Criatura — Elfo Druida</em><br>{T}: Adicione um mana verde. Sempre que um terreno entrar no campo de batalha sob seu controle, ganhe 1 ponto de vida.</div>
+        <div class="tabs"><span>Buscar</span><span>Decks</span><span>Anotações</span><span>Mais</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.feat{background:var(--bg2)}
+.feat h2,.inst h2,.faq h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 36px}
+.grid h3{font-size:19px;color:var(--gold);margin-bottom:6px}
+.grid p{margin:0;color:var(--soft)}
+</style>
+<section class="band feat">
+  <div class="wrap">
+    <h2>Feito para quem está aprendendo</h2>
+    <div class="grid" id="feats"></div>
+  </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px}
+.steps li{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--gold);color:#24160a;font-weight:800;margin-bottom:12px}
+.steps b{display:block;font-size:17px;margin-bottom:4px}
+.steps span{color:var(--soft)}
+.note{margin-top:22px;color:var(--soft);max-width:60em}
+</style>
+<section class="band inst" id="instalar">
+  <div class="wrap">
+    <h2>Como instalar</h2>
+    <ol class="steps" id="steps"></ol>
+    <p class="note">O Android pode mostrar um aviso de "app desconhecido" porque o Grimório não vem da Play Store. Toque em <b>Mais detalhes</b> e depois em <b>Instalar mesmo assim</b>. Para atualizar, é só baixar e instalar a versão nova por cima: seus decks e anotações continuam lá.</p>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--bg2)}
+details{border-bottom:1px solid var(--line);padding:16px 0;max-width:820px}
+summary{cursor:pointer;font-weight:700;font-size:17px;min-height:28px}
+details p{color:var(--soft);margin:10px 0 0}
+footer{padding:28px max(5vw,16px);color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+</style>
+<section class="band faq">
+  <div class="wrap">
+    <h2>Perguntas</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+<footer><div class="wrap">Dados das cartas: Scryfall. O Grimório é um app de fã, não é produzido nem endossado pela Wizards of the Coast.</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+{
+  // link do APK (ex.: GitHub Releases). Vazio = botão "Download em breve".
+  const APK_URL = 'https://github.com/VitorMartins47/grimorio/releases/latest/download/grimorio.apk';
+
+  const feats = [
+    ['Texto em português', 'Mostra o texto oficial quando a carta saiu em português. Se nunca saiu, traduz automaticamente usando os termos certos do jogo.'],
+    ['Busca rápida', 'Por nome em inglês ou português, por cor, tipo, valor de mana e por função no deck: rampa, remoção, compra de cards.'],
+    ['Anotações em cada carta', 'Guarde dicas, combos e quando jogar. Todas as anotações ficam reunidas numa aba só.'],
+    ['Decks de Commander', 'Escolha o comandante e a busca já mostra só o que cabe nas cores dele. O app avisa se alguma regra do formato não bate.'],
+    ['Estatísticas do deck', 'Curva de mana, quantidade de terrenos e símbolos de cada cor para acertar a base de mana.'],
+    ['Glossário', 'Voar, Atropelar, Resguardo, imposto de comandante: cada termo explicado em português.']
+  ];
+  document.getElementById('feats').innerHTML = feats.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+  const steps = [
+    ['Baixe o APK', 'Toque em "Baixar para Android" no celular. O download começa na hora.'],
+    ['Abra o arquivo', 'Pela notificação do download ou pela pasta Downloads.'],
+    ['Permita a instalação', 'Na primeira vez, o Android pede para liberar instalações vindas do navegador. Libere.'],
+    ['Instale e abra', 'Toque em Instalar. O Grimório aparece junto com seus outros apps.']
+  ];
+  document.getElementById('steps').innerHTML = steps.map(([t, d]) => `<li><b>${t}</b><span>${d}</span></li>`).join('');
+
+  const faq = [
+    ['Funciona no iPhone?', 'Por enquanto, só no Android. O iPhone não permite instalar apps fora da App Store.'],
+    ['Precisa de internet?', 'Para buscar cartas e traduzir, sim. Decks e anotações ficam salvos no celular e abrem sem internet.'],
+    ['Preciso criar conta?', 'Não. Tudo fica guardado no próprio aparelho. Em Mais › Backup dá para exportar seus dados para não perder nada ao trocar de celular.'],
+    ['A tradução automática é confiável?', 'Ela acerta a maior parte, mas pode errar em textos mais complicados. A carta mostra quando o texto é oficial e quando é tradução automática, e você pode corrigir a tradução no próprio app.']
+  ];
+  document.getElementById('faq').innerHTML = faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+  if (APK_URL) {
+    const b = document.getElementById('dl');
+    b.href = APK_URL;
+    b.textContent = 'Baixar para Android';
+    b.classList.remove('off');
+    if (window.qrcode) {
+      const q = qrcode(0, 'M');
+      q.addData(APK_URL);
+      q.make();
+      document.getElementById('qrimg').innerHTML = q.createSvgTag({ cellSize: 4, margin: 0 });
+      document.getElementById('qr').classList.add('on');
+    }
+  }
+}
+</script>
+</body>
+</html>
